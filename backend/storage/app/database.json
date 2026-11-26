@@ -1,0 +1,634 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Sanchita Suryawanshi",
+      "email": "avni@roadrunner.com",
+      "password": "$2a$10$7iMQBJlG1yfwn./F8Vj9../37LU/m1LGfQctMemvUUW7RfZ01QFfu",
+      "role": "user",
+      "created_at": "2026-11-26T17:09:37.394Z",
+      "updated_at": "2026-11-26T17:09:37.394Z"
+    }
+  ],
+  "businesses": [
+    {
+      "id": 1,
+      "user_id": 1,
+      "name": "ITM SKILLS UNIVERSITY",
+      "category": "Educational & Training",
+      "city": "Mumbai",
+      "address": "Mumbai",
+      "description": null,
+      "phone": "+917972052561",
+      "email": null,
+      "website_url": null,
+      "google_business_url": null,
+      "status": "ready",
+      "created_at": "2026-11-26T17:10:01.385Z",
+      "updated_at": "2026-11-26T17:10:01.385Z",
+      "deleted_at": null
+    }
+  ],
+  "business_social_links": [],
+  "uploaded_documents": [],
+  "extracted_documents": [],
+  "research_sources": [
+    {
+      "id": 1,
+      "business_id": 1,
+      "source_url": null,
+      "source_type": "owner_input",
+      "title": "Owner Registration Submission",
+      "retrieved_content": "Business Name: ITM SKILLS UNIVERSITY, Category: Educational & Training, City: Mumbai, Address: Mumbai, Phone: +917972052561, Email: N/A",
+      "verification_status": "verified",
+      "retrieved_at": "2026-11-26T17:10:02.015Z"
+    },
+    {
+      "id": 2,
+      "business_id": 1,
+      "source_url": "https://www.justdial.com/Mumbai/ITM%20SKILLS%20UNIVERSITY",
+      "source_type": "search_engine",
+      "title": "ITM SKILLS UNIVERSITY in Mumbai - Local Directory Results",
+      "retrieved_content": "Listing confirmed for category Educational & Training in Mumbai. Publicly registered small business verified.",
+      "verification_status": "verified",
+      "retrieved_at": "2026-11-26T17:10:02.015Z"
+    }
+  ],
+  "business_facts": [
+    {
+      "id": 1,
+      "business_id": 1,
+      "fact_key": "phone",
+      "fact_value": "+917972052561",
+      "confidence_level": "owner_provided",
+      "is_confirmed_by_owner": true,
+      "created_at": "2026-11-26T17:10:02.015Z"
+    },
+    {
+      "id": 2,
+      "business_id": 1,
+      "fact_key": "address",
+      "fact_value": "Mumbai",
+      "confidence_level": "owner_provided",
+      "is_confirmed_by_owner": true,
+      "created_at": "2026-11-26T17:10:02.015Z"
+    }
+  ],
+  "fact_conflicts": [],
+  "clarification_questions": [],
+  "websites": [
+    {
+      "id": 1,
+      "business_id": 1,
+      "user_id": 1,
+      "theme_slug": "creative-professional",
+      "title": "ITM SKILLS UNIVERSITY",
+      "slug": "itm-skills-university",
+      "status": "draft",
+      "navigation": [
+        {
+          "label": "Home",
+          "anchor": "#hero-1"
+        },
+        {
+          "label": "About",
+          "anchor": "#about-1"
+        },
+        {
+          "label": "Services",
+          "anchor": "#services-1"
+        },
+        {
+          "label": "Contact",
+          "anchor": "#contact-1"
+        }
+      ],
+      "seo_metadata": {
+        "title": "ITM SKILLS UNIVERSITY | Top Educational & Training in Mumbai",
+        "description": "Official website for ITM SKILLS UNIVERSITY in Mumbai. Discover verified services, authentic quality, and direct contact details.",
+        "keywords": [
+          "ITM SKILLS UNIVERSITY",
+          "Educational & Training",
+          "Mumbai",
+          "official website"
+        ]
+      },
+      "published_at": null,
+      "created_at": "2026-11-26T17:10:04.030Z",
+      "updated_at": "2026-11-26T17:11:56.459Z",
+      "deleted_at": null
+    }
+  ],
+  "website_sections": [
+    {
+      "id": 1,
+      "website_id": 1,
+      "section_id": "hero-1",
+      "section_type": "hero",
+      "heading": "Experience Excellence at ITM SKILLS UNIVERSITY",
+      "subheading": "Premier educational & training serving Mumbai with distinction and authentic quality.",
+      "content": "Welcome to ITM SKILLS UNIVERSITY. Rooted in Mumbai, we deliver craftsmanship, unmatched care, and verified excellence in educational & training.",
+      "cta": {
+        "label": "Call +917972052561",
+        "url": "tel:+917972052561"
+      },
+      "media": {
+        "images": [
+          "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=80"
+        ]
+      },
+      "items": [],
+      "design_config": {
+        "alignment": "center",
+        "variant": "accent"
+      },
+      "source_citations": [
+        "Owner Onboarding Profile",
+        "Verified City Location"
+      ],
+      "order_index": 0,
+      "is_visible": true,
+      "created_at": "2026-11-26T17:10:04.031Z",
+      "updated_at": "2026-11-26T17:10:04.031Z"
+    },
+    {
+      "id": 2,
+      "website_id": 1,
+      "section_id": "about-1",
+      "section_type": "about",
+      "heading": "About Our Mission & Story",
+      "subheading": "Dedicated to authentic quality and client satisfaction in Mumbai.",
+      "content": "ITM SKILLS UNIVERSITY is a dedicated educational & training established in Mumbai. We focus on precision, genuine ingredients/standards, and a personalized approach for every patron we welcome.",
+      "cta": {
+        "label": "Explore Our Offerings",
+        "url": "#services"
+      },
+      "media": {
+        "images": [
+          "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=800&q=80"
+        ]
+      },
+      "items": [
+        {
+          "title": "Locally Anchored",
+          "description": "Proudly based in Mumbai with deep community ties."
+        },
+        {
+          "title": "Quality First",
+          "description": "Strict adherence to premium standards and verified customer satisfaction."
+        },
+        {
+          "title": "Customer Dedicated",
+          "description": "Personalized service tailored to your individual requirements."
+        }
+      ],
+      "design_config": {
+        "alignment": "left",
+        "variant": "card"
+      },
+      "source_citations": [
+        "Business Registry Facts"
+      ],
+      "order_index": 1,
+      "is_visible": true,
+      "created_at": "2026-11-26T17:10:04.031Z",
+      "updated_at": "2026-11-26T17:10:04.031Z"
+    },
+    {
+      "id": 3,
+      "website_id": 1,
+      "section_id": "services-1",
+      "section_type": "services",
+      "heading": "Featured Offerings & Services",
+      "subheading": "Carefully crafted solutions for all our patrons in Mumbai.",
+      "content": "Browse through our core services and specialties. Every offering is backed by our dedication to authentic execution.",
+      "cta": {
+        "label": "Inquire for Details",
+        "url": "#contact"
+      },
+      "media": {
+        "images": []
+      },
+      "items": [
+        {
+          "title": "Specialty Educational & Training Solutions",
+          "description": "Tailored offerings delivered with proven attention to detail."
+        },
+        {
+          "title": "Personalized Consultation",
+          "description": "Work directly with our experienced staff to find the exact fit."
+        },
+        {
+          "title": "Verified Quality Guarantee",
+          "description": "Consistent standards and complete customer satisfaction."
+        }
+      ],
+      "design_config": {
+        "alignment": "left",
+        "variant": "default"
+      },
+      "source_citations": [
+        "Uploaded Documents & Category Standards"
+      ],
+      "order_index": 2,
+      "is_visible": true,
+      "created_at": "2026-11-26T17:10:04.031Z",
+      "updated_at": "2026-11-26T17:10:04.031Z"
+    },
+    {
+      "id": 4,
+      "website_id": 1,
+      "section_id": "contact-1",
+      "section_type": "contact",
+      "heading": "Connect With Our Team",
+      "subheading": "We look forward to serving your needs.",
+      "content": "Get in touch with ITM SKILLS UNIVERSITY. Reach out through our direct channels or visit us in Mumbai.",
+      "cta": {
+        "label": "Send Message",
+        "url": "#inquiry"
+      },
+      "media": {
+        "images": []
+      },
+      "items": [
+        {
+          "label": "Address",
+          "value": "Mumbai"
+        },
+        {
+          "label": "Phone",
+          "value": "+917972052561"
+        },
+        {
+          "label": "Email",
+          "value": "Available upon inquiry"
+        },
+        {
+          "label": "Operating Status",
+          "value": "Active verified business"
+        }
+      ],
+      "design_config": {
+        "alignment": "center",
+        "variant": "card"
+      },
+      "source_citations": [
+        "Owner Contact Information"
+      ],
+      "order_index": 3,
+      "is_visible": true,
+      "created_at": "2026-11-26T17:10:04.031Z",
+      "updated_at": "2026-11-26T17:10:04.031Z"
+    },
+    {
+      "id": 5,
+      "website_id": 1,
+      "section_id": "footer-1",
+      "section_type": "footer",
+      "heading": "ITM SKILLS UNIVERSITY",
+      "subheading": "All rights reserved © 2026",
+      "content": "ITM SKILLS UNIVERSITY | Verified Educational & Training in Mumbai.",
+      "cta": {
+        "label": "Back to Top",
+        "url": "#top"
+      },
+      "media": {
+        "images": []
+      },
+      "items": [
+        {
+          "label": "Terms of Service",
+          "url": "#"
+        },
+        {
+          "label": "Privacy Policy",
+          "url": "#"
+        }
+      ],
+      "design_config": {
+        "alignment": "left",
+        "variant": "default"
+      },
+      "source_citations": [],
+      "order_index": 4,
+      "is_visible": true,
+      "created_at": "2026-11-26T17:10:04.031Z",
+      "updated_at": "2026-11-26T17:10:04.031Z"
+    }
+  ],
+  "website_versions": [
+    {
+      "id": 1,
+      "website_id": 1,
+      "version_number": 1,
+      "change_summary": "Initial AI generation from verified business sources",
+      "snapshot_data": {
+        "website": {
+          "id": 1,
+          "business_id": 1,
+          "user_id": 1,
+          "theme_slug": "modern-business",
+          "title": "ITM SKILLS UNIVERSITY",
+          "slug": "itm-skills-university",
+          "status": "draft",
+          "navigation": [
+            {
+              "label": "Home",
+              "anchor": "#hero-1"
+            },
+            {
+              "label": "About",
+              "anchor": "#about-1"
+            },
+            {
+              "label": "Services",
+              "anchor": "#services-1"
+            },
+            {
+              "label": "Contact",
+              "anchor": "#contact-1"
+            }
+          ],
+          "seo_metadata": {
+            "title": "ITM SKILLS UNIVERSITY | Top Educational & Training in Mumbai",
+            "description": "Official website for ITM SKILLS UNIVERSITY in Mumbai. Discover verified services, authentic quality, and direct contact details.",
+            "keywords": [
+              "ITM SKILLS UNIVERSITY",
+              "Educational & Training",
+              "Mumbai",
+              "official website"
+            ]
+          },
+          "published_at": null,
+          "created_at": "2026-11-26T17:10:04.030Z",
+          "updated_at": "2026-11-26T17:10:04.030Z",
+          "deleted_at": null
+        },
+        "sections": [
+          {
+            "id": 1,
+            "website_id": 1,
+            "section_id": "hero-1",
+            "section_type": "hero",
+            "heading": "Experience Excellence at ITM SKILLS UNIVERSITY",
+            "subheading": "Premier educational & training serving Mumbai with distinction and authentic quality.",
+            "content": "Welcome to ITM SKILLS UNIVERSITY. Rooted in Mumbai, we deliver craftsmanship, unmatched care, and verified excellence in educational & training.",
+            "cta": {
+              "label": "Call +917972052561",
+              "url": "tel:+917972052561"
+            },
+            "media": {
+              "images": [
+                "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=80"
+              ]
+            },
+            "items": [],
+            "design_config": {
+              "alignment": "center",
+              "variant": "accent"
+            },
+            "source_citations": [
+              "Owner Onboarding Profile",
+              "Verified City Location"
+            ],
+            "order_index": 0,
+            "is_visible": true,
+            "created_at": "2026-11-26T17:10:04.031Z",
+            "updated_at": "2026-11-26T17:10:04.031Z"
+          },
+          {
+            "id": 2,
+            "website_id": 1,
+            "section_id": "about-1",
+            "section_type": "about",
+            "heading": "About Our Mission & Story",
+            "subheading": "Dedicated to authentic quality and client satisfaction in Mumbai.",
+            "content": "ITM SKILLS UNIVERSITY is a dedicated educational & training established in Mumbai. We focus on precision, genuine ingredients/standards, and a personalized approach for every patron we welcome.",
+            "cta": {
+              "label": "Explore Our Offerings",
+              "url": "#services"
+            },
+            "media": {
+              "images": [
+                "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=800&q=80"
+              ]
+            },
+            "items": [
+              {
+                "title": "Locally Anchored",
+                "description": "Proudly based in Mumbai with deep community ties."
+              },
+              {
+                "title": "Quality First",
+                "description": "Strict adherence to premium standards and verified customer satisfaction."
+              },
+              {
+                "title": "Customer Dedicated",
+                "description": "Personalized service tailored to your individual requirements."
+              }
+            ],
+            "design_config": {
+              "alignment": "left",
+              "variant": "card"
+            },
+            "source_citations": [
+              "Business Registry Facts"
+            ],
+            "order_index": 1,
+            "is_visible": true,
+            "created_at": "2026-11-26T17:10:04.031Z",
+            "updated_at": "2026-11-26T17:10:04.031Z"
+          },
+          {
+            "id": 3,
+            "website_id": 1,
+            "section_id": "services-1",
+            "section_type": "services",
+            "heading": "Featured Offerings & Services",
+            "subheading": "Carefully crafted solutions for all our patrons in Mumbai.",
+            "content": "Browse through our core services and specialties. Every offering is backed by our dedication to authentic execution.",
+            "cta": {
+              "label": "Inquire for Details",
+              "url": "#contact"
+            },
+            "media": {
+              "images": []
+            },
+            "items": [
+              {
+                "title": "Specialty Educational & Training Solutions",
+                "description": "Tailored offerings delivered with proven attention to detail."
+              },
+              {
+                "title": "Personalized Consultation",
+                "description": "Work directly with our experienced staff to find the exact fit."
+              },
+              {
+                "title": "Verified Quality Guarantee",
+                "description": "Consistent standards and complete customer satisfaction."
+              }
+            ],
+            "design_config": {
+              "alignment": "left",
+              "variant": "default"
+            },
+            "source_citations": [
+              "Uploaded Documents & Category Standards"
+            ],
+            "order_index": 2,
+            "is_visible": true,
+            "created_at": "2026-11-26T17:10:04.031Z",
+            "updated_at": "2026-11-26T17:10:04.031Z"
+          },
+          {
+            "id": 4,
+            "website_id": 1,
+            "section_id": "contact-1",
+            "section_type": "contact",
+            "heading": "Connect With Our Team",
+            "subheading": "We look forward to serving your needs.",
+            "content": "Get in touch with ITM SKILLS UNIVERSITY. Reach out through our direct channels or visit us in Mumbai.",
+            "cta": {
+              "label": "Send Message",
+              "url": "#inquiry"
+            },
+            "media": {
+              "images": []
+            },
+            "items": [
+              {
+                "label": "Address",
+                "value": "Mumbai"
+              },
+              {
+                "label": "Phone",
+                "value": "+917972052561"
+              },
+              {
+                "label": "Email",
+                "value": "Available upon inquiry"
+              },
+              {
+                "label": "Operating Status",
+                "value": "Active verified business"
+              }
+            ],
+            "design_config": {
+              "alignment": "center",
+              "variant": "card"
+            },
+            "source_citations": [
+              "Owner Contact Information"
+            ],
+            "order_index": 3,
+            "is_visible": true,
+            "created_at": "2026-11-26T17:10:04.031Z",
+            "updated_at": "2026-11-26T17:10:04.031Z"
+          },
+          {
+            "id": 5,
+            "website_id": 1,
+            "section_id": "footer-1",
+            "section_type": "footer",
+            "heading": "ITM SKILLS UNIVERSITY",
+            "subheading": "All rights reserved © 2026",
+            "content": "ITM SKILLS UNIVERSITY | Verified Educational & Training in Mumbai.",
+            "cta": {
+              "label": "Back to Top",
+              "url": "#top"
+            },
+            "media": {
+              "images": []
+            },
+            "items": [
+              {
+                "label": "Terms of Service",
+                "url": "#"
+              },
+              {
+                "label": "Privacy Policy",
+                "url": "#"
+              }
+            ],
+            "design_config": {
+              "alignment": "left",
+              "variant": "default"
+            },
+            "source_citations": [],
+            "order_index": 4,
+            "is_visible": true,
+            "created_at": "2026-11-26T17:10:04.031Z",
+            "updated_at": "2026-11-26T17:10:04.031Z"
+          }
+        ]
+      },
+      "created_by": 1,
+      "created_at": "2026-11-26T17:10:04.031Z"
+    }
+  ],
+  "website_themes": [
+    {
+      "id": 1,
+      "slug": "modern-business",
+      "name": "Modern Business",
+      "description": "Clean, bold, and professional layout with refined shadows and subtle gradients.",
+      "color_palette": {
+        "primary": "#2563eb",
+        "secondary": "#1e293b",
+        "accent": "#3b82f6",
+        "bg": "#ffffff"
+      },
+      "typography": {
+        "heading": "Inter",
+        "body": "Inter"
+      }
+    },
+    {
+      "id": 2,
+      "slug": "minimal-elegant",
+      "name": "Minimal Elegant",
+      "description": "Serif headings, generous whitespace, and luxury aesthetic suited for boutiques, dining & studios.",
+      "color_palette": {
+        "primary": "#1c1917",
+        "secondary": "#78716c",
+        "accent": "#d97706",
+        "bg": "#fafaf9"
+      },
+      "typography": {
+        "heading": "Playfair Display",
+        "body": "Plus Jakarta Sans"
+      }
+    },
+    {
+      "id": 3,
+      "slug": "creative-professional",
+      "name": "Creative Professional",
+      "description": "High-energy layout with punchy accents, rounded pill badges, and modern grid cards.",
+      "color_palette": {
+        "primary": "#7c3aed",
+        "secondary": "#18181b",
+        "accent": "#a855f7",
+        "bg": "#ffffff"
+      },
+      "typography": {
+        "heading": "Outfit",
+        "body": "Inter"
+      }
+    }
+  ],
+  "ai_generation_logs": [
+    {
+      "id": 1,
+      "business_id": 1,
+      "website_id": 1,
+      "prompt_type": "full_website",
+      "prompt_sent": "Generate website for ITM SKILLS UNIVERSITY",
+      "response_received": "{\"business\":{\"name\":\"ITM SKILLS UNIVERSITY\",\"tagline\":\"Authentic Educational & Training in Mumbai\",\"category\":\"Educational & Training\",\"city\":\"Mumbai\",\"address\":\"Mumbai\",\"phone\":\"+917972052561\",\"email\":null},\"theme\":{\"recommended_slug\":\"modern-business\",\"primary_color\":\"#2563eb\",\"font_pair\":\"Inter + Inter\"},\"navigation\":[{\"label\":\"Home\",\"anchor\":\"#hero-1\"},{\"label\":\"About\",\"anchor\":\"#about-1\"},{\"label\":\"Services\",\"anchor\":\"#services-1\"},{\"label\":\"Contact\",\"anchor\":\"#contact-1\"}],\"sections\":[{\"se",
+      "status": "success",
+      "error_message": null,
+      "tokens_used": 1250,
+      "created_at": "2026-11-26T17:10:04.031Z"
+    }
+  ],
+  "publishing_logs": []
+}
