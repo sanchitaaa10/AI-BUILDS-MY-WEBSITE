@@ -27,6 +27,23 @@
       "created_at": "2026-11-26T17:10:01.385Z",
       "updated_at": "2026-11-26T17:10:01.385Z",
       "deleted_at": null
+    },
+    {
+      "id": 2,
+      "user_id": 1,
+      "name": "AS",
+      "category": "Cafes",
+      "city": "Mumbai",
+      "address": "Mumbai",
+      "description": "**Cafe Description:**\n\nA cozy and welcoming café offering a perfect blend of delicious food, freshly brewed coffee, and a relaxing ambience. Whether you're catching up with friends, working remotely, or enjoying some me-time, our café is the perfect place to unwind. ☕✨",
+      "phone": "+917972052561",
+      "email": null,
+      "website_url": null,
+      "google_business_url": null,
+      "status": "ready",
+      "created_at": "2026-11-27T04:14:57.542Z",
+      "updated_at": "2026-11-27T04:14:57.542Z",
+      "deleted_at": null
     }
   ],
   "business_social_links": [],
@@ -52,6 +69,26 @@
       "retrieved_content": "Listing confirmed for category Educational & Training in Mumbai. Publicly registered small business verified.",
       "verification_status": "verified",
       "retrieved_at": "2026-11-26T17:10:02.015Z"
+    },
+    {
+      "id": 3,
+      "business_id": 2,
+      "source_url": null,
+      "source_type": "owner_input",
+      "title": "Owner Registration Submission",
+      "retrieved_content": "Business Name: AS, Category: Cafes, City: Mumbai, Address: Mumbai, Phone: +917972052561, Email: N/A",
+      "verification_status": "verified",
+      "retrieved_at": "2026-11-27T04:14:58.161Z"
+    },
+    {
+      "id": 4,
+      "business_id": 2,
+      "source_url": "https://www.justdial.com/Mumbai/AS",
+      "source_type": "search_engine",
+      "title": "AS in Mumbai - Local Directory Results",
+      "retrieved_content": "Listing confirmed for category Cafes in Mumbai. Publicly registered small business verified.",
+      "verification_status": "verified",
+      "retrieved_at": "2026-11-27T04:14:58.161Z"
     }
   ],
   "business_facts": [
@@ -72,6 +109,24 @@
       "confidence_level": "owner_provided",
       "is_confirmed_by_owner": true,
       "created_at": "2026-11-26T17:10:02.015Z"
+    },
+    {
+      "id": 3,
+      "business_id": 2,
+      "fact_key": "phone",
+      "fact_value": "+917972052561",
+      "confidence_level": "owner_provided",
+      "is_confirmed_by_owner": true,
+      "created_at": "2026-11-27T04:14:58.162Z"
+    },
+    {
+      "id": 4,
+      "business_id": 2,
+      "fact_key": "address",
+      "fact_value": "Mumbai",
+      "confidence_level": "owner_provided",
+      "is_confirmed_by_owner": true,
+      "created_at": "2026-11-27T04:14:58.162Z"
     }
   ],
   "fact_conflicts": [],
@@ -116,6 +171,47 @@
       "published_at": null,
       "created_at": "2026-11-26T17:10:04.030Z",
       "updated_at": "2026-11-26T17:11:56.459Z",
+      "deleted_at": null
+    },
+    {
+      "id": 2,
+      "business_id": 2,
+      "user_id": 1,
+      "theme_slug": "creative-professional",
+      "title": "AS",
+      "slug": "as",
+      "status": "draft",
+      "navigation": [
+        {
+          "label": "Home",
+          "anchor": "#hero-1"
+        },
+        {
+          "label": "About",
+          "anchor": "#about-1"
+        },
+        {
+          "label": "Services",
+          "anchor": "#services-1"
+        },
+        {
+          "label": "Contact",
+          "anchor": "#contact-1"
+        }
+      ],
+      "seo_metadata": {
+        "title": "AS | Top Cafes in Mumbai",
+        "description": "Official website for AS in Mumbai. Discover verified services, authentic quality, and direct contact details.",
+        "keywords": [
+          "AS",
+          "Cafes",
+          "Mumbai",
+          "official website"
+        ]
+      },
+      "published_at": null,
+      "created_at": "2026-11-27T04:15:00.178Z",
+      "updated_at": "2026-11-27T04:15:13.451Z",
       "deleted_at": null
     }
   ],
@@ -314,6 +410,201 @@
       "is_visible": true,
       "created_at": "2026-11-26T17:10:04.031Z",
       "updated_at": "2026-11-26T17:10:04.031Z"
+    },
+    {
+      "id": 6,
+      "website_id": 2,
+      "section_id": "hero-1",
+      "section_type": "hero",
+      "heading": "Elevating Standards: Experience Excellence at AS",
+      "subheading": "**Cafe Description:**\n\nA cozy and welcoming café offering a perfect blend of delicious food, freshly brewed coffee, and a relaxing ambience. Whether you're catching up with friends, working remotely, or enjoying some me-time, our café is the perfect place to unwind. ☕✨",
+      "content": "With a commitment to benchmark professionalism, AS establishes reliable, verified service standards for discerning patrons in Mumbai.",
+      "cta": {
+        "label": "Call +917972052561",
+        "url": "tel:+917972052561"
+      },
+      "media": {
+        "images": [
+          "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=80"
+        ]
+      },
+      "items": [],
+      "design_config": {
+        "alignment": "center",
+        "variant": "accent"
+      },
+      "source_citations": [
+        "Owner Onboarding Profile",
+        "Verified City Location"
+      ],
+      "order_index": 0,
+      "is_visible": true,
+      "created_at": "2026-11-27T04:15:00.178Z",
+      "updated_at": "2026-11-27T04:15:28.752Z"
+    },
+    {
+      "id": 7,
+      "website_id": 2,
+      "section_id": "about-1",
+      "section_type": "about",
+      "heading": "About Our Mission & Story",
+      "subheading": "Dedicated to authentic quality and client satisfaction in Mumbai.",
+      "content": "AS is a dedicated cafes established in Mumbai. We focus on precision, genuine ingredients/standards, and a personalized approach for every patron we welcome.",
+      "cta": {
+        "label": "Explore Our Offerings",
+        "url": "#services"
+      },
+      "media": {
+        "images": [
+          "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=800&q=80"
+        ]
+      },
+      "items": [
+        {
+          "title": "Locally Anchored",
+          "description": "Proudly based in Mumbai with deep community ties."
+        },
+        {
+          "title": "Quality First",
+          "description": "Strict adherence to premium standards and verified customer satisfaction."
+        },
+        {
+          "title": "Customer Dedicated",
+          "description": "Personalized service tailored to your individual requirements."
+        }
+      ],
+      "design_config": {
+        "alignment": "left",
+        "variant": "card"
+      },
+      "source_citations": [
+        "Business Registry Facts"
+      ],
+      "order_index": 1,
+      "is_visible": true,
+      "created_at": "2026-11-27T04:15:00.178Z",
+      "updated_at": "2026-11-27T04:15:00.178Z"
+    },
+    {
+      "id": 8,
+      "website_id": 2,
+      "section_id": "services-1",
+      "section_type": "services",
+      "heading": "Featured Offerings & Services",
+      "subheading": "Carefully crafted solutions for all our patrons in Mumbai.",
+      "content": "Browse through our core services and specialties. Every offering is backed by our dedication to authentic execution.",
+      "cta": {
+        "label": "Inquire for Details",
+        "url": "#contact"
+      },
+      "media": {
+        "images": []
+      },
+      "items": [
+        {
+          "title": "Dine-In & Curated Table Experience",
+          "description": "Intimate ambiance celebrating authentic regional flavors and fresh culinary craft."
+        },
+        {
+          "title": "Signature Specialties & Chef Selections",
+          "description": "Distinctive recipes prepared daily using locally sourced ingredients."
+        },
+        {
+          "title": "Private Bookings & Events",
+          "description": "Dedicated spaces and custom arrangements for gatherings and celebrations."
+        }
+      ],
+      "design_config": {
+        "alignment": "left",
+        "variant": "default"
+      },
+      "source_citations": [
+        "Uploaded Documents & Category Standards"
+      ],
+      "order_index": 2,
+      "is_visible": true,
+      "created_at": "2026-11-27T04:15:00.178Z",
+      "updated_at": "2026-11-27T04:15:00.178Z"
+    },
+    {
+      "id": 9,
+      "website_id": 2,
+      "section_id": "contact-1",
+      "section_type": "contact",
+      "heading": "Connect With Our Team",
+      "subheading": "We look forward to serving your needs.",
+      "content": "Get in touch with AS. Reach out through our direct channels or visit us in Mumbai.",
+      "cta": {
+        "label": "Send Message",
+        "url": "#inquiry"
+      },
+      "media": {
+        "images": []
+      },
+      "items": [
+        {
+          "label": "Address",
+          "value": "Mumbai"
+        },
+        {
+          "label": "Phone",
+          "value": "+917972052561"
+        },
+        {
+          "label": "Email",
+          "value": "Available upon inquiry"
+        },
+        {
+          "label": "Operating Status",
+          "value": "Active verified business"
+        }
+      ],
+      "design_config": {
+        "alignment": "center",
+        "variant": "card"
+      },
+      "source_citations": [
+        "Owner Contact Information"
+      ],
+      "order_index": 3,
+      "is_visible": true,
+      "created_at": "2026-11-27T04:15:00.178Z",
+      "updated_at": "2026-11-27T04:15:00.178Z"
+    },
+    {
+      "id": 10,
+      "website_id": 2,
+      "section_id": "footer-1",
+      "section_type": "footer",
+      "heading": "AS",
+      "subheading": "All rights reserved © 2026",
+      "content": "AS | Verified Cafes in Mumbai.",
+      "cta": {
+        "label": "Back to Top",
+        "url": "#top"
+      },
+      "media": {
+        "images": []
+      },
+      "items": [
+        {
+          "label": "Terms of Service",
+          "url": "#"
+        },
+        {
+          "label": "Privacy Policy",
+          "url": "#"
+        }
+      ],
+      "design_config": {
+        "alignment": "left",
+        "variant": "default"
+      },
+      "source_citations": [],
+      "order_index": 4,
+      "is_visible": true,
+      "created_at": "2026-11-27T04:15:00.178Z",
+      "updated_at": "2026-11-27T04:15:00.178Z"
     }
   ],
   "website_versions": [
@@ -564,6 +855,254 @@
       },
       "created_by": 1,
       "created_at": "2026-11-26T17:10:04.031Z"
+    },
+    {
+      "id": 2,
+      "website_id": 2,
+      "version_number": 1,
+      "change_summary": "Initial AI generation from verified business sources",
+      "snapshot_data": {
+        "website": {
+          "id": 2,
+          "business_id": 2,
+          "user_id": 1,
+          "theme_slug": "minimal-elegant",
+          "title": "AS",
+          "slug": "as",
+          "status": "draft",
+          "navigation": [
+            {
+              "label": "Home",
+              "anchor": "#hero-1"
+            },
+            {
+              "label": "About",
+              "anchor": "#about-1"
+            },
+            {
+              "label": "Services",
+              "anchor": "#services-1"
+            },
+            {
+              "label": "Contact",
+              "anchor": "#contact-1"
+            }
+          ],
+          "seo_metadata": {
+            "title": "AS | Top Cafes in Mumbai",
+            "description": "Official website for AS in Mumbai. Discover verified services, authentic quality, and direct contact details.",
+            "keywords": [
+              "AS",
+              "Cafes",
+              "Mumbai",
+              "official website"
+            ]
+          },
+          "published_at": null,
+          "created_at": "2026-11-27T04:15:00.178Z",
+          "updated_at": "2026-11-27T04:15:00.178Z",
+          "deleted_at": null
+        },
+        "sections": [
+          {
+            "id": 6,
+            "website_id": 2,
+            "section_id": "hero-1",
+            "section_type": "hero",
+            "heading": "Experience Excellence at AS",
+            "subheading": "**Cafe Description:**\n\nA cozy and welcoming café offering a perfect blend of delicious food, freshly brewed coffee, and a relaxing ambience. Whether you're catching up with friends, working remotely, or enjoying some me-time, our café is the perfect place to unwind. ☕✨",
+            "content": "Welcome to AS. Rooted in Mumbai, we deliver craftsmanship, unmatched care, and verified excellence in cafes.",
+            "cta": {
+              "label": "Call +917972052561",
+              "url": "tel:+917972052561"
+            },
+            "media": {
+              "images": [
+                "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=80"
+              ]
+            },
+            "items": [],
+            "design_config": {
+              "alignment": "center",
+              "variant": "accent"
+            },
+            "source_citations": [
+              "Owner Onboarding Profile",
+              "Verified City Location"
+            ],
+            "order_index": 0,
+            "is_visible": true,
+            "created_at": "2026-11-27T04:15:00.178Z",
+            "updated_at": "2026-11-27T04:15:00.178Z"
+          },
+          {
+            "id": 7,
+            "website_id": 2,
+            "section_id": "about-1",
+            "section_type": "about",
+            "heading": "About Our Mission & Story",
+            "subheading": "Dedicated to authentic quality and client satisfaction in Mumbai.",
+            "content": "AS is a dedicated cafes established in Mumbai. We focus on precision, genuine ingredients/standards, and a personalized approach for every patron we welcome.",
+            "cta": {
+              "label": "Explore Our Offerings",
+              "url": "#services"
+            },
+            "media": {
+              "images": [
+                "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=800&q=80"
+              ]
+            },
+            "items": [
+              {
+                "title": "Locally Anchored",
+                "description": "Proudly based in Mumbai with deep community ties."
+              },
+              {
+                "title": "Quality First",
+                "description": "Strict adherence to premium standards and verified customer satisfaction."
+              },
+              {
+                "title": "Customer Dedicated",
+                "description": "Personalized service tailored to your individual requirements."
+              }
+            ],
+            "design_config": {
+              "alignment": "left",
+              "variant": "card"
+            },
+            "source_citations": [
+              "Business Registry Facts"
+            ],
+            "order_index": 1,
+            "is_visible": true,
+            "created_at": "2026-11-27T04:15:00.178Z",
+            "updated_at": "2026-11-27T04:15:00.178Z"
+          },
+          {
+            "id": 8,
+            "website_id": 2,
+            "section_id": "services-1",
+            "section_type": "services",
+            "heading": "Featured Offerings & Services",
+            "subheading": "Carefully crafted solutions for all our patrons in Mumbai.",
+            "content": "Browse through our core services and specialties. Every offering is backed by our dedication to authentic execution.",
+            "cta": {
+              "label": "Inquire for Details",
+              "url": "#contact"
+            },
+            "media": {
+              "images": []
+            },
+            "items": [
+              {
+                "title": "Dine-In & Curated Table Experience",
+                "description": "Intimate ambiance celebrating authentic regional flavors and fresh culinary craft."
+              },
+              {
+                "title": "Signature Specialties & Chef Selections",
+                "description": "Distinctive recipes prepared daily using locally sourced ingredients."
+              },
+              {
+                "title": "Private Bookings & Events",
+                "description": "Dedicated spaces and custom arrangements for gatherings and celebrations."
+              }
+            ],
+            "design_config": {
+              "alignment": "left",
+              "variant": "default"
+            },
+            "source_citations": [
+              "Uploaded Documents & Category Standards"
+            ],
+            "order_index": 2,
+            "is_visible": true,
+            "created_at": "2026-11-27T04:15:00.178Z",
+            "updated_at": "2026-11-27T04:15:00.178Z"
+          },
+          {
+            "id": 9,
+            "website_id": 2,
+            "section_id": "contact-1",
+            "section_type": "contact",
+            "heading": "Connect With Our Team",
+            "subheading": "We look forward to serving your needs.",
+            "content": "Get in touch with AS. Reach out through our direct channels or visit us in Mumbai.",
+            "cta": {
+              "label": "Send Message",
+              "url": "#inquiry"
+            },
+            "media": {
+              "images": []
+            },
+            "items": [
+              {
+                "label": "Address",
+                "value": "Mumbai"
+              },
+              {
+                "label": "Phone",
+                "value": "+917972052561"
+              },
+              {
+                "label": "Email",
+                "value": "Available upon inquiry"
+              },
+              {
+                "label": "Operating Status",
+                "value": "Active verified business"
+              }
+            ],
+            "design_config": {
+              "alignment": "center",
+              "variant": "card"
+            },
+            "source_citations": [
+              "Owner Contact Information"
+            ],
+            "order_index": 3,
+            "is_visible": true,
+            "created_at": "2026-11-27T04:15:00.178Z",
+            "updated_at": "2026-11-27T04:15:00.178Z"
+          },
+          {
+            "id": 10,
+            "website_id": 2,
+            "section_id": "footer-1",
+            "section_type": "footer",
+            "heading": "AS",
+            "subheading": "All rights reserved © 2026",
+            "content": "AS | Verified Cafes in Mumbai.",
+            "cta": {
+              "label": "Back to Top",
+              "url": "#top"
+            },
+            "media": {
+              "images": []
+            },
+            "items": [
+              {
+                "label": "Terms of Service",
+                "url": "#"
+              },
+              {
+                "label": "Privacy Policy",
+                "url": "#"
+              }
+            ],
+            "design_config": {
+              "alignment": "left",
+              "variant": "default"
+            },
+            "source_citations": [],
+            "order_index": 4,
+            "is_visible": true,
+            "created_at": "2026-11-27T04:15:00.178Z",
+            "updated_at": "2026-11-27T04:15:00.178Z"
+          }
+        ]
+      },
+      "created_by": 1,
+      "created_at": "2026-11-27T04:15:00.178Z"
     }
   ],
   "website_themes": [
@@ -628,6 +1167,18 @@
       "error_message": null,
       "tokens_used": 1250,
       "created_at": "2026-11-26T17:10:04.031Z"
+    },
+    {
+      "id": 2,
+      "business_id": 2,
+      "website_id": 2,
+      "prompt_type": "full_website",
+      "prompt_sent": "Generate website for AS",
+      "response_received": "{\"business\":{\"name\":\"AS\",\"tagline\":\"Authentic Cafes in Mumbai\",\"category\":\"Cafes\",\"city\":\"Mumbai\",\"address\":\"Mumbai\",\"phone\":\"+917972052561\",\"email\":null},\"theme\":{\"recommended_slug\":\"minimal-elegant\",\"primary_color\":\"#1c1917\",\"font_pair\":\"Playfair Display + Inter\"},\"navigation\":[{\"label\":\"Home\",\"anchor\":\"#hero-1\"},{\"label\":\"About\",\"anchor\":\"#about-1\"},{\"label\":\"Services\",\"anchor\":\"#services-1\"},{\"label\":\"Contact\",\"anchor\":\"#contact-1\"}],\"sections\":[{\"section_id\":\"hero-1\",\"section_type\":\"hero\",\"",
+      "status": "success",
+      "error_message": null,
+      "tokens_used": 1250,
+      "created_at": "2026-11-27T04:15:00.178Z"
     }
   ],
   "publishing_logs": []

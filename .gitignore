@@ -1,5 +1,9 @@
 node_modules/
+vendor/
 .env
+.phpunit.result.cache
+database.sqlite
+*.sqlite
 .DS_Store
 storage/app/public/documents/*
 !storage/app/public/documents/.gitkeep
